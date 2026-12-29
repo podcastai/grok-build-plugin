@@ -1,0 +1,24 @@
+{
+  "name": "podcastai",
+  "version": "1.0.0",
+  "description": "Search podcast transcripts, write show notes, turn highlights into captioned Shorts, and schedule posts on YouTube, Instagram, LinkedIn, and X. Requires a paid PodcastAI plan.",
+  "author": {
+    "name": "PodcastAI",
+    "email": "help@podcastai.com"
+  },
+  "homepage": "https://podcastai.com",
+  "license": "MIT",
+  "keywords": [
+    "podcast",
+    "podcast hosting",
+    "shorts",
+    "clips",
+    "show notes",
+    "social scheduling",
+    "transcripts",
+    "analytics"
+  ],
+  "logo": "assets/logo.png",
+  "repository": "https://github.com/podcastai/grok-build-plugin",
+  "mcpServers": ".mcp.json"
+}
